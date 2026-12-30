@@ -1,5 +1,3 @@
-# Jesse Chase
-
 ## Cybersecurity | Purple Team Security | Python
 ## Big Data Analytics | Network Security | IoT
 
