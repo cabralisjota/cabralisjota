@@ -128,7 +128,7 @@ engineering, investigation and remediation.
 
 ## Research Principles
 
-Build. Test. Document. Improve.
+Build. Test. Document. Improve. Never stop learning.
 
 All security testing is restricted to owned
 or explicitly authorized environments.
