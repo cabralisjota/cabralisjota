@@ -109,19 +109,6 @@ engineering, investigation and remediation.
 
 [Repository](https://github.com/cabralisjota/auth-log-analyzer)
 
-## Technical Skills
-
-| Area | Technologies and practical lab skills |
-|---|---|
-| Programming | Python, SQL, Bash |
-| Security operations | SIEM, SOAR, detection engineering |
-| Security analytics | Elasticsearch, Kibana, ES|QL, ECS |
-| Network security | TCP/IP, PCAP, Scapy, IDS |
-| Web security | HTTP, APIs, SQLi training, access control |
-| Development | Flask, Linux, Termux, Git, GitHub |
-| Data analytics | Data processing, reporting, visualization |
-| Hardware | Raspberry Pi, ESP32, Pico W, Flipper Zero, WiFi Pineapple |
-
 ## Currently Developing
 
 - Fortinet cybersecurity training
