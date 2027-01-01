@@ -9,6 +9,75 @@ My portfolio connects authorized security
 testing with defensive monitoring, detection
 engineering, investigation and remediation.
 
+## Education
+
+- Diploma in Big Data Analytics
+- Electrical Techniques training
+- Electronics and electroacoustics background
+
+## Featured Projects
+
+### Sentinel 3.1 - Security Operations Platform
+
+- Modular SIEM and SOAR laboratory
+- Five custom detection rules
+- MITRE ATT&CK mapping
+- Threat hunting and incident investigation
+- Elasticsearch and Elastic Security
+- Kibana and ES|QL lab investigations
+- Sanitized security evidence export
+- 73/73 documented regression tests passed
+
+[Repository](https://github.com/cabralisjota/sentinel-3.1)
+
+[Interactive SOC Lab](https://sentinel-2-0.onrender.com/soc-demo)
+
+### Web Security Workbench & Network Forensics Lab
+
+- 17 implemented web and API security modules
+- OWASP security assessment and training
+- SQL injection detection and experimental validation
+- Authentication and authorization testing
+- HTTP security headers and TLS analysis
+- PCAP analysis using Python and Scapy
+- TCP/IP and HTTP forensic investigations
+- Experimental intrusion and port scan detection
+- Structured JSON evidence and forensic reporting
+- Independent detection accuracy validation in progress
+
+[Repository](https://github.com/cabralisjota/web-security-workbench-and-network-forensics-lab)
+
+[Live Demo](https://web-security-workbench-psv0.onrender.com/)
+
+### ERL36 — Entelechial Rhizomatic Learning
+
+- Independent relational machine learning research
+- Diagram of Opposites (DOO) computational architecture
+- Unsupervised relational learning
+- Contextual and semantic relationship discovery
+- Experimental mathematical and computational validation
+- Exploratory AUROC evaluation
+- Independent validation in progress
+
+[Research Repository](https://github.com/cabralisjota/ERL36-Entelechial-Rhizomatic-Learning-)
+
+### Sentinel Wardriver
+
+- Wireless network discovery
+- GPS-tagged observations and mapping
+- Android and Termux development
+- Experimental hardware integration
+
+[Repository](https://github.com/cabralisjota/sentinel-wardriver)
+
+### Sentinel Access Lab
+
+- RFID access control simulation
+- Authentication and authorization monitoring
+- Access denial detection
+- Physical security incident investigation
+
+[Repository](https://github.com/cabralisjota/rfid-access-lab)
 
 ## 🛠️ Technical Toolkit
 
@@ -45,70 +114,6 @@ engineering, investigation and remediation.
 | **Software Engineering** | Full-Stack Development · API Integration · Version Control · Cloud Deployment · Software Testing · Data Visualization |
  ## Featured Cybersecurity Projects
 
-### Sentinel 3.1 - Security Operations Platform
-
-- Modular SIEM and SOAR laboratory
-- Five custom detection rules
-- MITRE ATT&CK mapping
-- Threat hunting and incident investigation
-- Elasticsearch and Elastic Security
-- Kibana and ES|QL lab investigations
-- Sanitized security evidence export
-- 73/73 documented regression tests passed
-
-[Repository](https://github.com/cabralisjota/sentinel-2.0)
-
-[Interactive SOC Lab](https://sentinel-2-0.onrender.com/soc-demo)
-
-### Web Security Workbench 5.4
-
-- 17 synthetic web and API security modules
-- SQL injection training
-- Broken access control
-- Authentication and session security
-- HTTP security headers and TLS observations
-- AI-assisted remediation guidance
-- Vulnerable and corrected lab comparisons
-
-[Repository](https://github.com/cabralisjota/web-security-workbench)
-
-### Network Forensics Lab
-
-- PCAP analysis using Python and Scapy
-- TCP/IP and HTTP investigations
-- Experimental intrusion detection
-- Port scan detection
-- Structured forensic reporting
-- Documented packet investigations
-
-[Repository](https://github.com/cabralisjota/network-forensics-lab)
-
-### Sentinel Access Lab
-
-- RFID access control simulation
-- Authentication and authorization monitoring
-- Access denial detection
-- Physical security incident investigation
-
-[Repository](https://github.com/cabralisjota/sentinel-access-lab)
-
-### Sentinel Wardriver
-
-- Wireless network discovery
-- GPS-tagged observations and mapping
-- Android and Termux development
-- Experimental hardware integration
-
-[Repository](https://github.com/cabralisjota/sentinel-wardriver)
-
-### Authentication Log Analyzer
-
-- Python authentication log analysis
-- Failed login investigations
-- Security event identification
-
-[Repository](https://github.com/cabralisjota/auth-log-analyzer)
-
 ## Currently Developing
 
 - Fortinet cybersecurity training
@@ -119,12 +124,6 @@ engineering, investigation and remediation.
 - Metasploit fundamentals
 - Active Directory security
 - Endpoint security and incident response
-
-## Education
-
-- Diploma in Big Data Analytics
-- Electrical Techniques training
-- Electronics and electroacoustics background
 
 ## Research Principles
 
