@@ -116,6 +116,9 @@ engineering, investigation and remediation.
 
 ## Currently Developing
 
+- ERL36
+- Sentinel 3.2
+- Workbench and network forensics lab 
 - Fortinet cybersecurity training
 - Documented Nmap assessments
 - Burp Suite fundamentals
