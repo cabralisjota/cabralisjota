@@ -13,7 +13,7 @@ engineering, investigation and remediation.
 
 - Diploma in Big Data Analytics
 - Electrical Techniques training
-- Electronics and electroacoustics background
+- English Lit and Electroacoustics background
 
 ## Featured Projects
 
